@@ -1,0 +1,11 @@
+# Patrón Observer  
+El patrón Observer es un patrón de diseño de software que se utiliza en la programación reactiva. [En este patrón, un objeto mantiene una lista de sus dependientes, llamados observadores, y los notifica automáticamente de cualquier cambio de estado, generalmente llamando a uno de sus métodos ](https://stackoverflow.com/questions/34306813/what-is-an-observable-in-reactive-programming)[1](https://stackoverflow.com/questions/34306813/what-is-an-observable-in-reactive-programming)[2](https://reactiveprogramming.io/blog/en/design-patterns/observer)[3](https://www.oreilly.com/library/view/scala-reactive-programming/9781787288645/86a0a981-3bf8-460b-bfea-6137ad7d3bb0.xhtml).
+
+Si bien el patrón Observer es utilizado en la programación reactiva, no es lo mismo que la programación reactiva. La programación reactiva es un paradigma de programación que se enfoca en propagar fácilmente los cambios en un flujo de datos a través de la ejecución de un programa. [Es una idea o estilo de programación que permite que cuando un valor cambia o se actualiza en una ubicación, las cosas que dependen del valor de ese objeto se recalculen y actualicen en varias otras ubicaciones de manera no bloqueante, sin tener que atar hilos esperando eventos que sucedan ](https://stackoverflow.com/questions/16652773/what-is-difference-between-observer-pattern-and-reactive-programming)[4](https://stackoverflow.com/questions/16652773/what-is-difference-between-observer-pattern-and-reactive-programming).
+
+En el contexto de la programación reactiva, este patrón es fundamental para establecer relaciones de dependencia entre los elementos de un sistema y manejar eventos asíncronos de manera eficiente. Para tener una base sólida para comprender el patrón Observer y su aplicación en la programación reactiva en Scala tenemos "Functional Programming in Scala" (Programación funcional en Scala)
+
+Autores: Paul Chiusano, Rúnar Bjarnason.
+Aunque este libro se centra en la programación funcional en Scala, aborda la programación reactiva y el patrón Observer desde una perspectiva funcional. Scala es un lenguaje que se utiliza a menudo en entornos reactivos.
+
+![image](https://github.com/Camello15/Programacion-Reactiva/assets/116181666/c3c5f007-2fd5-4168-9ed8-db66fa20a1c3)
